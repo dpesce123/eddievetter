@@ -1,0 +1,44 @@
+html{
+  font-family: "Arial", sans-serif;  
+  font-size: 1rem;
+  color: Black;
+} 
+ 
+ img {
+    width: 1000px; /*set the width or max-width*/
+    height: auto; /*this makes sure to maintain the aspect ratio*/
+}
+
+.headerul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333;
+}
+
+.headerli {
+  float: left;
+}
+
+.headerli a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.headerli a:hover {
+  background-color: #111;
+}
+
+.fill {
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100%;
+}
+
+.active {
+  background-color: DarkTurquoise;
