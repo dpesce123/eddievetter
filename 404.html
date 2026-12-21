@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Page not found - Eddie Vetter Racing</title>
+  <script>
+    // RaceChamp is a single-page app: GitHub Pages only has racechamp/index.html, so addresses inside it
+    // (e.g. racechamp/gearing) land here. Send them to the app, which restores the address from ?route=.
+    (function () {
+      var marker = '/racechamp/';
+      var path = location.pathname;
+      var index = path.indexOf(marker);
+      if (index < 0) return;
+      var appRoot = path.slice(0, index + marker.length);
+      location.replace(appRoot + '?route=' + encodeURIComponent(path.slice(appRoot.length) + location.search) + location.hash);
+    })();
+  </script>
+</head>
+<body>
+  <h1>Page not found</h1>
+  <!-- HARDCODE: site address; update if a custom domain is added -->
+  <p><a href="/eddievetter/">Back to Eddie Vetter Racing</a></p>
+</body>
+</html>
